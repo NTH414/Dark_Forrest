@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AC Skeleton - Archer
+  m_Controller: {fileID: 9100000, guid: 24c5b59b76390944a8ccd90f8bdf7403, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 7cf499fa973bdb44d9888ac4060ae004, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fb1ff84c5b4483c448d3b90775a8d6db, type: 2}
